@@ -8,6 +8,6 @@ IT Administrator in Hyderabad, working mostly on identity: hybrid Active Directo
 
 **Repos:**
 - [identity-secops-automation](https://github.com/karthksai027/identity-secops-automation): the AD and Entra ID scripts I use at work, plus KQL and lab scripts from SC-200 study (clearly marked).
-- [SC-300-Identity-and-Access-Admin](https://github.com/karthksai027/SC-300-Identity-and-Access-Admin): 46 SC-300 labs rewritten for the current Entra admin center, covering every exam skill.
+- [SC-300-Identity-and-Access-Admin](https://github.com/karthksai027/SC-300-Identity-and-Access-Admin): 46 SC-300 labs for the current Entra admin center, based on the October 2026 skills outline.
 
 [LinkedIn](https://www.linkedin.com/in/saikarthik-m365/)
